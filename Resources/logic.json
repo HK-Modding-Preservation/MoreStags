@@ -269,7 +269,7 @@
   },
   {
     "name": "Stag-Lower_Kingdom's_Edge",
-    "logic": "Deepnest_East_02 + (RIGHTDASH | WINGS | RIGHTSUPERDASH | ACID | ENEMYPOGOS | SPELLAIRSTALL + $CASTSPELL[before:ROOMSOUL]) | Stag-Lower_Kingdom's_Edge + Can_Stag"
+    "logic": "Deepnest_East_02 + (RIGHTDASH | WINGS | LEFTCLAW | RIGHTSUPERDASH | ACID | ENEMYPOGOS | SPELLAIRSTALL + $CASTSPELL[before:ROOMSOUL]) | Stag-Lower_Kingdom's_Edge + Can_Stag"
   },
   {
     "name": "Stag-Hoppers",

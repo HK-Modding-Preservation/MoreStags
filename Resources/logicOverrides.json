@@ -1,842 +1,846 @@
 [
-    {
-        "name": "Abyss_02[bot1]",
-        "logic": "ORIG | Stag-Broken_Bridge + Can_Stag"
-    },
-    {
-        "name": "Abyss_02[right1]",
-        "logic": "ORIG | Stag-Broken_Bridge + Can_Stag + (RIGHTCLAW | WINGS | RIGHTDASH | RIGHTSUPERDASH | ENEMYPOGOS)"
-    },
-    {
-        "name": "Abyss_04",
-        "logic": "ORIG | Stag-Ancient_Basin + Can_Stag"
-    },
-    {
-        "name": "Abyss_06_Core",
-        "logic": "ORIG | Stag-The_Abyss + Can_Stag"
-    },
-    {
-        "name": "Abyss_09[right3]",
-        "logic": "ORIG | Stag-Void_Tendrils + Can_Stag"
-    },
-    {
-        "name": "Abyss_15[top1]",
-        "logic": "ORIG | Stag-Birthplace + Can_Stag + (LEFTDASH | LEFTSUPERDASH) + (ANYCLAW | WINGS + ENEMYPOGOS)"
-    },
-    {
-        "name": "Abyss_19[bot1]",
-        "logic": "ORIG | Abyss_19[left1]"
-    },
-    {
-        "name": "Abyss_19[bot2]",
-        "logic": "ORIG | Abyss_19[left1] + Plank-Broken_Vessel_Shortcut?TRUE"
-    },
-    {
-        "name": "Abyss_19[right1]",
-        "logic": "ORIG | Abyss_19[left1] + Plank-Broken_Vessel_Shortcut?TRUE"
-    },
-    {
-        "name": "Abyss_20[top1]",
-        "logic": "ORIG | Stag-Mawlurks + Can_Stag"
-    },
-    {
-        "name": "Abyss_21[right1]",
-        "logic": "ORIG | Stag-Monarch_Wings + Can_Stag"
-    },
-    {
-        "name": "Arcane_Egg-Birthplace",
-        "logic": "ORIG | Stag-Birthplace + Can_Stag + (LEFTDASH | LEFTSUPERDASH) + (ANYCLAW | WINGS)"
-    },
-    {
-        "name": "Baldur_Shell",
-        "logic": "ORIG | Stag-Baldur_Shell + Can_Stag"
-    },
-    {
-        "name": "Bench-Bretta",
-        "logic": "ORIG | Stag-Bretta + Can_Stag + $BENCHRESET"
-    },
-    {
-        "name": "Bench-Gardens_Cornifer",
-        "logic": "ORIG | Stag-Garden_Respite + Can_Stag + $BENCHRESET"
-    },
-    {
-        "name": "Bench-Quirrel",
-        "logic": "ORIG | Stag-Rafters_Lookout + Can_Stag + $BENCHRESET"
-    },
-    {
-        "name": "Boss_Essence-Failed_Champion",
-        "logic": "ORIG | Stag-False_Knight + Can_Stag + Defeated_False_Knight + Defeated_Failed_Champion + DREAMNAIL"
-    },
-    {
-        "name": "Cliffs_01",
-        "logic": "ORIG | Stag-Wasteland + Can_Stag"
-    },
-    {
-        "name": "Cliffs_02",
-        "logic": "ORIG | Stag-Gorb + Can_Stag + (LEFTDASH | WINGS | LEFTCLAW | ENEMYPOGOS)"
-    },
-    {
-        "name": "Cliffs_02[bot1]",
-        "logic": "ORIG | Stag-Gorb + Can_Stag + Plank-Cliff's_Pass?FALSE"
-    },
-    {
-        "name": "Cliffs_02[bot2]",
-        "logic": "ORIG | Stag-Gorb + Can_Stag"
-    },
-    {
-        "name": "Crossroads_10[left1]",
-        "logic": "ORIG | Stag-False_Knight + Can_Stag"
-    },
-    {
-        "name": "Crossroads_10[right1]",
-        "logic": "ORIG | Stag-False_Knight + Can_Stag + Defeated_False_Knight"
-    },
-    {
-        "name": "Crossroads_18[right1]",
-        "logic": "ORIG | Stag-Southwest_Crossroads + Can_Stag"
-    },
-    {
-        "name": "Crossroads_31[right1]",
-        "logic": "ORIG | Stag-East_Crossroads + Can_Stag"
-    },
-    {
-        "name": "Crossroads_38[right1]",
-        "logic": "ORIG | Stag-Grubfather + Can_Stag"
-    },
-    {
-        "name": "Crossroads_45[right1]",
-        "logic": "ORIG | Stag-Myla + Can_Stag"
-    },
-    {
-        "name": "Crossroads_46b[right1]",
-        "logic": "ORIG | Stag-Upper_Tram + Can_Stag"
-    },
-    {
-        "name": "Deepnest_16[bot1]",
-        "logic": "ORIG | Stag-Labyrinth + Can_Stag + (LEFTCLAW | WINGS + (RIGHTCLAW | $SHADESKIP | ENEMYPOGOS))"
-    },
-    {
-        "name": "Deepnest_16[left1]",
-        "logic": "ORIG | Stag-Labyrinth + Can_Stag + Collapser-Deepnest_By_Mantis_Lords_Path?TRUE + (LEFTCLAW | WINGS + (RIGHTCLAW | ENEMYPOGOS))"
-    },
-    {
-        "name": "Deepnest_26",
-        "logic": "ORIG | Stag-Failed_Tramway + Can_Stag + (WINGS | ANYCLAW)"
-    },
-    {
-        "name": "Deepnest_30[top1]",
-        "logic": "ORIG | Stag-Deep_Spring + Can_Stag + (ANYCLAW | WINGS)"
-    },
-    {
-        "name": "Deepnest_44[top1]",
-        "logic": "ORIG | Stag-Shadow_Gauntlet + Can_Stag + ANYCLAW"
-    },
-    {
-        "name": "Deepnest_45_v02[left1]",
-        "logic": "ORIG | Stag-Weavers'_Den + Can_Stag + (RIGHTCLAW | WINGS | LEFTCLAW + (RIGHTDASH | RIGHTSUPERDASH)) + Wall-Weaver's_Den_Secret?TRUE"
-    },
-    {
-        "name": "Deepnest_East_04",
-        "logic": "ORIG | Stag-Bardoon + Can_Stag"
-    },
-    {
-        "name": "Deepnest_East_04[left2]",
-        "logic": "ORIG | Stag-Bardoon + Can_Stag"
-    },
-    {
-        "name": "Deepnest_East_04[right2]",
-        "logic": "ORIG | Stag-Bardoon + Can_Stag"
-    },
-    {
-        "name": "Deepnest_East_06[left1]",
-        "logic": "ORIG | Stag-Hoppers + Can_Stag"
-    },
-    {
-        "name": "Deepnest_East_11",
-        "logic": "ORIG | Stag-Camp + Can_Stag"
-    },
-    {
-        "name": "Deepnest_East_11[bot1]",
-        "logic": "ORIG | Stag-Camp + Can_Stag"
-    },
-    {
-        "name": "Deepnest_East_11[left1]",
-        "logic": "ORIG | Stag-Camp + Can_Stag + (LEFTCLAW + RIGHTDASH | RIGHTCLAW | WINGS)"
-    },
-    {
-        "name": "Deepnest_East_14[top2]",
-        "logic": "ORIG | Stag-Lower_Kingdom's_Edge + Can_Stag + WINGS + ANYCLAW + Broke_Oro_Quake_Floor_2"
-    },
-    {
-        "name": "Deepnest_East_14b[right1]",
-        "logic": "ORIG | Stag-Quick_Slash + Can_Stag"
-    },
-    {
-        "name": "Deepnest_East_14b[top1]",
-        "logic": "ORIG | Stag-Quick_Slash + Can_Stag + (LEFTCLAW | WINGS | ENEMYPOGOS)"
-    },
-    {
-        "name": "Deepnest_East_17[left1]",
-        "logic": "ORIG | Stag-Buried_Treasure + Can_Stag + ANYCLAW + Broke_420_Rock_Quake_Floor_1 + Broke_420_Rock_Quake_Floor_2 + Broke_420_Rock_Quake_Floor_3 + Broke_420_Rock_Quake_Floor_4 + Broke_420_Rock_Quake_Floor_5 + Broke_420_Rock_Quake_Floor_6 + Broke_420_Rock_Quake_Floor_7 + Broke_420_Rock_Quake_Floor_8 + Broke_420_Rock_Quake_Floor_9 + Broke_420_Rock_Quake_Floor_10 + Broke_420_Rock_Quake_Floor_11"
-    },
-    {
-        "name": "Descending_Dark",
-        "logic": "ORIG | Stag-Crystallised_Mound + Can_Stag"
-    },
-    {
-        "name": "Dreamshield",
-        "logic": "ORIG | Stag-Dreamshield + Can_Stag"
-    },
-    {
-        "name": "Fungus1_01[left1]",
-        "logic": "ORIG | Stag-Waterfall_East + Can_Stag"
-    },
-    {
-        "name": "Fungus1_01[right1]",
-        "logic": "ORIG | Stag-Waterfall_East + Can_Stag"
-    },
-    {
-        "name": "Fungus1_02[right1]",
-        "logic": "ORIG | Fungus1_02"
-    },
-    {
-        "name": "Fungus1_02[right2]",
-        "logic": "ORIG | Fungus1_02"
-    },
-    {
-        "name": "Fungus1_03[bot1]",
-        "logic": "ORIG | Fungus1_03"
-    },
-    {
-        "name": "Fungus1_03[left1]",
-        "logic": "ORIG | Fungus1_03"
-    },
-    {
-        "name": "Fungus1_03[right1]",
-        "logic": "ORIG | Fungus1_03"
-    },
-    {
-        "name": "Fungus1_07[left1]",
-        "logic": "ORIG | Fungus1_07"
-    },
-    {
-        "name": "Fungus1_07[right1]",
-        "logic": "ORIG | Fungus1_07"
-    },
-    {
-        "name": "Fungus1_07[top1]",
-        "logic": "ORIG | Fungus1_07"
-    },
-    {
-        "name": "Fungus1_11",
-        "logic": "ORIG | Stag-Gulkas + Can_Stag"
-    },
-    {
-        "name": "Fungus1_13[right1]",
-        "logic": "ORIG | Stag-Durandoos + Can_Stag"
-    },
-    {
-        "name": "Fungus1_24[left1]",
-        "logic": "ORIG | Stag-Garden_Respite + Can_Stag"
-    },
-    {
-        "name": "Fungus1_28[left1]",
-        "logic": "ORIG | Stag-Baldur_Shell + Can_Stag + (LEFTCLAW | RIGHTCLAW + WINGS)"
-    },
-    {
-        "name": "Fungus1_28[left2]",
-        "logic": "ORIG | Stag-Baldur_Shell + Can_Stag + (LEFTCLAW | RIGHTCLAW + WINGS)"
-    },
-    {
-        "name": "Fungus1_30",
-        "logic": "ORIG | Stag-Artist's_Approach + Can_Stag"
-    },
-    {
-        "name": "Fungus1_32[bot1]",
-        "logic": "ORIG | Fungus1_32"
-    },
-    {
-        "name": "Fungus1_32[left1]",
-        "logic": "ORIG | Fungus1_32"
-    },
-    {
-        "name": "Fungus1_32[top1]",
-        "logic": "ORIG | Fungus1_32"
-    },
-    {
-        "name": "Fungus1_36[left1]",
-        "logic": "ORIG | Stag-Stone_Sanctuary + Can_Stag"
-    },
-    {
-        "name": "Fungus2_07[left1]",
-        "logic": "ORIG | Stag-Upper_Wastes + Can_Stag"
-    },
-    {
-        "name": "Fungus2_07[right1]",
-        "logic": "ORIG | Stag-Upper_Wastes + Can_Stag"
-    },
-    {
-        "name": "Fungus2_08[left1]",
-        "logic": "ORIG | Stag-Elder_Hu + Can_Stag"
-    },
-    {
-        "name": "Fungus2_08[left2]",
-        "logic": "ORIG | Stag-Elder_Hu + Can_Stag"
-    },
-    {
-        "name": "Fungus2_08[right1]",
-        "logic": "ORIG | Stag-Elder_Hu + Can_Stag"
-    },
-    {
-        "name": "Fungus2_10[bot1]",
-        "logic": "ORIG | Stag-Pilgrim's_Way + Can_Stag"
-    },
-    {
-        "name": "Fungus2_10[right1]",
-        "logic": "ORIG | Stag-Pilgrim's_Way + Can_Stag"
-    },
-    {
-        "name": "Fungus2_10[right2]",
-        "logic": "ORIG | Stag-Pilgrim's_Way + Can_Stag"
-    },
-    {
-        "name": "Fungus2_11",
-        "logic": "ORIG | Stag-Fungal_Nexus + Can_Stag"
-    },
-    {
-        "name": "Fungus2_12[bot1]",
-        "logic": "ORIG | Stag-Mantis_Outskirts + Can_Stag"
-    },
-    {
-        "name": "Fungus2_13",
-        "logic": "ORIG | Stag-Bretta + Can_Stag + (RIGHTDASH | RIGHTSUPERDASH | ANYCLAW | WINGS | ENEMYPOGOS | PRECISEMOVEMENT)"
-    },
-    {
-        "name": "Fungus2_13[left3]",
-        "logic": "ORIG | Stag-Bretta + Can_Stag"
-    },
-    {
-        "name": "Fungus2_15",
-        "logic": "ORIG | Stag-Mantis_Village + Can_Stag"
-    },
-    {
-        "name": "Fungus2_15[top3]",
-        "logic": "ORIG | Stag-Mantis_Village + Can_Stag + (WINGS | LEFTCLAW + (RIGHTCLAW | Lever-Mantis_Lords_Middle_Left?FALSE | ENEMYPOGOS))"
-    },
-    {
-        "name": "Fungus2_21[left1]",
-        "logic": "ORIG | Stag-City_Gate + Can_Stag + ((ACID | Lever-Pilgrim's_Way_Left?FALSE) | (RIGHTDASH | WINGS) + (Lever-Pilgrim's_Way_Left?TRUE | LEFTSUPERDASH | (FULLCLAW | WINGS + ANYCLAW) + LEFTDASH))"
-    },
-    {
-        "name": "Fungus2_28[left1]",
-        "logic": "ORIG | Stag-Fungal_Colony + Can_Stag"
-    },
-    {
-        "name": "Fungus2_28[left2]",
-        "logic": "ORIG | Stag-Fungal_Colony + Can_Stag"
-    },
-    {
-        "name": "Fungus2_29",
-        "logic": "ORIG | Stag-Fungal_Core + Can_Stag + (ANYCLAW | WINGS)"
-    },
-    {
-        "name": "Fungus2_29[bot1]",
-        "logic": "ORIG | Stag-Fungal_Core + Can_Stag"
-    },
-    {
-        "name": "Fungus2_29[right1]",
-        "logic": "ORIG | Stag-Fungal_Core + Can_Stag + Plank-Fungal_Core?TRUE"
-    },
-    {
-        "name": "Fungus2_30[bot1]",
-        "logic": "ORIG | Stag-Fungal_Elder + Can_Stag"
-    },
-    {
-        "name": "Fungus2_30[top1]",
-        "logic": "ORIG | Stag-Fungal_Elder + Can_Stag + (RIGHTCLAW | LEFTCLAW + (LEFTDASH | LEFTSUPERDASH | WINGS))"
-    },
-    {
-        "name": "Fungus3_04",
-        "logic": "ORIG | Stag-Mantis_Petras + Can_Stag"
-    },
-    {
-        "name": "Fungus3_22",
-        "logic": "ORIG | Stag-Upper_Gardens + Can_Stag"
-    },
-    {
-        "name": "Fungus3_25b[left1]",
-        "logic": "ORIG | Stag-East_Fog_Canyon + Can_Stag"
-    },
-    {
-        "name": "Fungus3_25b[right1]",
-        "logic": "ORIG | Stag-East_Fog_Canyon + Can_Stag"
-    },
-    {
-        "name": "Fungus3_30[bot1]",
-        "logic": "ORIG | Stag-West_Fog_Canyon + Can_Stag"
-    },
-    {
-        "name": "Fungus3_39[left1]",
-        "logic": "ORIG | Stag-Love_Key + Can_Stag + (ANYCLAW | WINGS)"
-    },
-    {
-        "name": "Fungus3_48[bot1]",
-        "logic": "ORIG | Stag-Loodles + Can_Stag"
-    },
-    {
-        "name": "Fungus3_archive[bot1]",
-        "logic": "ORIG | Stag-Archives_Entrance + Can_Stag"
-    },
-    {
-        "name": "Fungus3_archive[left1]",
-        "logic": "ORIG | Stag-Archives_Entrance + Can_Stag"
-    },
-    {
-        "name": "Geo_Chest-Weavers_Den",
-        "logic": "ORIG | Stag-Weavers'_Den + Can_Stag + (RIGHTCLAW | WINGS | LEFTCLAW + (RIGHTDASH | RIGHTSUPERDASH)) + Wall-Weaver's_Den_Secret?TRUE"
-    },
-    {
-        "name": "Geo_Rock-Abyss_1",
-        "logic": "ORIG | Stag-The_Abyss + Can_Stag + (RIGHTDASH + FULLCLAW | WINGS)"
-    },
-    {
-        "name": "Geo_Rock-Abyss_2",
-        "logic": "ORIG | Stag-The_Abyss + Can_Stag + (RIGHTDASH + FULLCLAW | WINGS)"
-    },
-    {
-        "name": "Geo_Rock-Abyss_3",
-        "logic": "ORIG | Stag-The_Abyss + Can_Stag"
-    },
-    {
-        "name": "Geo_Rock-Crossroads_Above_False_Knight",
-        "logic": "ORIG | Stag-False_Knight + Can_Stag + Defeated_False_Knight"
-    },
-    {
-        "name": "Geo_Rock-Crossroads_Before_Fungal",
-        "logic": "ORIG | Stag-Southwest_Crossroads + Can_Stag"
-    },
-    {
-        "name": "Geo_Rock-Deepnest_By_Mantis_Lords_Requires_Claw_1",
-        "logic": "ORIG | Stag-Labyrinth + Can_Stag + (ANYCLAW | WINGS | DAMAGEBOOSTS + $TAKEDAMAGE)"
-    },
-    {
-        "name": "Geo_Rock-Deepnest_By_Mantis_Lords_Requires_Claw_2",
-        "logic": "ORIG | Stag-Labyrinth + Can_Stag"
-    },
-    {
-        "name": "Geo_Rock-Deepnest_By_Mantis_Lords_Requires_Claw_3",
-        "logic": "ORIG | Stag-Labyrinth + Can_Stag"
-    },
-    {
-        "name": "Geo_Rock-Fungal_Below_Pilgrim's_Way",
-        "logic": "ORIG | Stag-Fungal_Nexus + Can_Stag"
-    },
-    {
-        "name": "Geo_Rock-Fungal_Core_Entrance",
-        "logic": "ORIG | Stag-Fungal_Core + Can_Stag"
-    },
-    {
-        "name": "Geo_Rock-Greenpath_Below_Skip_Squit",
-        "logic": "ORIG | Fungus1_02"
-    },
-    {
-        "name": "Geo_Rock-Greenpath_Second_Skip_Fool_Eater",
-        "logic": "ORIG | Fungus1_03"
-    },
-    {
-        "name": "Geo_Rock-Greenpath_Second_Skip_Lower",
-        "logic": "ORIG | Fungus1_03"
-    },
-    {
-        "name": "Geo_Rock-Greenpath_Skip_Squit",
-        "logic": "ORIG | Fungus1_02"
-    },
-    {
-        "name": "Geo_Rock-Hive_Stash",
-        "logic": "ORIG | Stag-Stash + Can_Stag"
-    },
-    {
-        "name": "Geo_Rock-Kingdom's_Edge_Above_420_Geo_Rock",
-        "logic": "ORIG | Stag-Buried_Treasure + Can_Stag + ANYCLAW + Broke_420_Rock_Quake_Floor_11 + Broke_420_Rock_Quake_Floor_10 + Broke_420_Rock_Quake_Floor_9 + Broke_420_Rock_Quake_Floor_8 + Broke_420_Rock_Quake_Floor_7 + Broke_420_Rock_Quake_Floor_6 + Broke_420_Rock_Quake_Floor_5 + Broke_420_Rock_Quake_Floor_4 + Broke_420_Rock_Quake_Floor_3"
-    },
-    {
-        "name": "Geo_Rock-Kingdom's_Edge_420_Geo_Rock",
-        "logic": "ORIG | Stag-Buried_Treasure + Can_Stag"
-    },
-    {
-        "name": "Geo_Rock-Love_Key",
-        "logic": "ORIG | Stag-Love_Key + Can_Stag"
-    },
-    {
-        "name": "GG_Lurker[left1]",
-        "logic": "ORIG | Stag-Pale_Lurker + Can_Stag + (WINGS + LEFTCLAW | Defeated_Pale_Lurker + (LEFTDASH | LEFTSUPERDASH | WINGS | LEFTCLAW))"
-    },
-    {
-        "name": "Grimmkin_Flame-Crystal_Peak",
-        "logic": "ORIG | Stag-Crystal_Corridor + Can_Stag + GRIMMCHILD"
-    },
-    {
-        "name": "Grub-Crossroads_Spike",
-        "logic": "ORIG | Stag-East_Crossroads + Can_Stag"
-    },
-    {
-        "name": "Grub-Crystallized_Mound",
-        "logic": "ORIG | Stag-Crystallised_Mound + Can_Stag"
-    },
-    {
-        "name": "Grub-Waterways_Requires_Tram",
-        "logic": "ORIG | Stag-East_Waterways + Can_Stag + (RIGHTSUPERDASH + WINGS + (RIGHTCLAW | LEFTCLAW + ENEMYPOGOS | ENEMYPOGOS + DANGEROUSSKIPS) | ACID + (RIGHTCLAW | LEFTCLAW + WINGS | WINGS + ENEMYPOGOS + DANGEROUSSKIPS))"
-    },
-    {
-        "name": "Hallownest_Seal-Deepnest_By_Mantis_Lords",
-        "logic": "ORIG | Stag-Labyrinth + Can_Stag + (LEFTCLAW + (WINGS | RIGHTDASH) | WINGS + (RIGHTCLAW | ENEMYPOGOS))"
-    },
-    {
-        "name": "Hive_01[left1]",
-        "logic": "ORIG | Stag-Hive_Entryway + Can_Stag"
-    },
-    {
-        "name": "Hive_02[left3]",
-        "logic": "ORIG | Stag-Honey_Tree + Can_Stag"
-    },
-    {
-        "name": "Hive_03[bot1]",
-        "logic": "ORIG | Stag-Stash + Can_Stag + (RIGHTCLAW | (LEFTCLAW | WINGS) + ENEMYPOGOS)"
-    },
-    {
-        "name": "Hive_03[right1]",
-        "logic": "ORIG | Stag-Stash + Can_Stag + (RIGHTCLAW | (LEFTCLAW | WINGS) + ENEMYPOGOS)"
-    },
-    {
-        "name": "Hive_03_c",
-        "logic": "ORIG | Stag-Library + Can_Stag"
-    },
-    {
-        "name": "Journal_Entry-Charged_Lumafly",
-        "logic": "ORIG | Stag-Teacher's_Archives + Can_Stag + (ACID + (RIGHTCLAW | WINGS + LEFTCLAW) | ACIDSKIPS + RIGHTSHARPSHADOW + WINGS + SPELLAIRSTALL + $CASTSPELL[2] + RIGHTCLAW + LEFTSUPERDASH)"
-    },
-    {
-        "name": "Journal_Entry-Void_Tendrils",
-        "logic": "ORIG | Stag-Void_Tendrils + Can_Stag"
-    },
-    {
-        "name": "King_Fragment",
-        "logic": "ORIG | Stag-Nursery + Can_Stag + Dive_Floor-White_Palace_Nursery?FALSE + (ANYCLAW | WINGS)"
-    },
-    {
-        "name": "King's_Idol-Glade_of_Hope",
-        "logic": "ORIG | Shrine_of_Believers"
-    },
-    {
-        "name": "Lever-Path_of_Pain",
-        "logic": "ORIG | Stag-Path_of_Pain_Lever + Can_Stag"
-    },
-    {
-        "name": "Lore_Tablet-Archives_Right",
-        "logic": "ORIG | (READ ? TRUE) + Stag-Teacher's_Archives + Can_Stag + (ANYCLAW | $SHRIEKPOGO[2])"
-    },
-    {
-        "name": "Lore_Tablet-City_Entrance",
-        "logic": "ORIG | (READ ? TRUE) + Stag-Rafters_Lookout + Can_Stag"
-    },
-    {
-        "name": "Lore_Tablet-Fungal_Wastes_Hidden",
-        "logic": "ORIG | (READ ? TRUE) + Stag-Upper_Wastes + Can_Stag + SPORESHROOM"
-    },
-    {
-        "name": "Lore_Tablet-Greenpath_Lifeblood",
-        "logic": "ORIG | (READ ? TRUE) + Stag-Moss_Knight + Can_Stag"
-    },
-        {
-        "name": "Lore_Tablet-Kingdom's_Edge",
-        "logic": "ORIG | Stag-Buried_Treasure + Can_Stag + ANYCLAW + SPORESHROOM + Broke_420_Rock_Quake_Floor_11 + Broke_420_Rock_Quake_Floor_10 + Broke_420_Rock_Quake_Floor_9 + Broke_420_Rock_Quake_Floor_8 + Broke_420_Rock_Quake_Floor_7 + Broke_420_Rock_Quake_Floor_6"
-    },
-    {
-        "name": "Mask_Shard-Stone_Sanctuary",
-        "logic": "ORIG | Stag-Stone_Sanctuary + Can_Stag"
-    },
-    {
-        "name": "Mines_02",
-        "logic": "ORIG | Stag-Mine_Entrance + Can_Stag"
-    },
-    {
-        "name": "Mines_10[bot1]",
-        "logic": "ORIG | Stag-Crystal_Corridor + Can_Stag + (FULLCLAW + LEFTSUPERDASH | WINGS + LEFTDASH + LEFTCLAW + (RIGHTCLAW | LEFTSUPERDASH + SPELLAIRSTALL + $CASTSPELL))"
-    },
-    {
-        "name": "Mines_10[left1]",
-        "logic": "ORIG | Stag-Crystal_Corridor + Can_Stag + (FULLCLAW + LEFTSUPERDASH | WINGS + LEFTDASH + LEFTCLAW + (RIGHTCLAW | LEFTSUPERDASH + SPELLAIRSTALL + $CASTSPELL))"
-    },
-    {
-        "name": "Mines_10[right1]",
-        "logic": "ORIG | Stag-Crystal_Corridor + Can_Stag + (RIGHTSUPERDASH | RIGHTDASH + WINGS + (RIGHTCLAW + SPELLAIRSTALL + $CASTSPELL[3] | $SHADESKIP))"
-    },
-    {
-        "name": "Mines_13[bot1]",
-        "logic": "ORIG | Stag-Overlook + Can_Stag"
-    },
-    {
-        "name": "Mines_13[right1]",
-        "logic": "ORIG | Stag-Overlook + Can_Stag"
-    },
-    {
-        "name": "Mines_20",
-        "logic": "ORIG | Stag-Crystal_Peak + Can_Stag + ANYCLAW"
-    },
-    {
-        "name": "Mines_20[bot1]",
-        "logic": "ORIG | Stag-Crystal_Peak + Can_Stag + (Lever-Crystal_Peak_Tall_Room_Upper?TRUE + Lever-Crystal_Peak_Tall_Room_Middle?TRUE | Lever-Crystal_Peak_Tall_Room_Lower?TRUE)"
-    },
-    {
-        "name": "Mines_20[left2]",
-        "logic": "ORIG | Stag-Crystal_Peak + Can_Stag + Lever-Crystal_Peak_Tall_Room_Upper?TRUE"
-    },
-    {
-        "name": "Mines_20[left3]",
-        "logic": "ORIG | Stag-Crystal_Peak + Can_Stag + (Lever-Crystal_Peak_Tall_Room_Upper?TRUE + Lever-Crystal_Peak_Tall_Room_Middle?TRUE | Lever-Crystal_Peak_Tall_Room_Lower?TRUE)"
-    },
-    {
-        "name": "Mines_20[right2]",
-        "logic": "ORIG | Stag-Crystal_Peak + Can_Stag"
-    },
-    {
-        "name": "Mines_34[bot1]",
-        "logic": "ORIG | Stag-Hallownest's_Crown + Can_Stag"
-    },
-    {
-        "name": "Mines_35[left1]",
-        "logic": "ORIG | Stag-Crystallised_Mound + Can_Stag + Plank-Crystallized_Mound?TRUE + (LEFTDASH | LEFTSUPERDASH | LEFTCLAW | WINGS | (FIREBALLSKIPS + (RIGHTFIREBALL | SCREAM)) + $CASTSPELL[3])"
-    },
-    {
-        "name": "Monomon",
-        "logic": "ORIG | Stag-Teacher's_Archives + Can_Stag + DREAMNAIL + (ACID | LEFTSUPERDASH + RIGHTCLAW) + (LEFTCLAW | WINGS + RIGHTCLAW)"
-    },
-    {
-        "name": "Pale_Ore-Basin",
-        "logic": "ORIG | Stag-Lower_Tramway + Can_Stag"
-    },
-    {
-        "name": "Queen_Fragment",
-        "logic": "ORIG | Stag-White_Lady + Can_Stag"
-    },
-    {
-        "name": "Queen's_Gardens_Map",
-        "logic": "ORIG | Stag-Garden_Respite + Can_Stag"
-    },
-    {
-        "name": "Quick_Slash",
-        "logic": "ORIG | Stag-Quick_Slash + Can_Stag"
-    },
-    {
-        "name": "RestingGrounds_08[left1]",
-        "logic": "ORIG | Stag-Shrine_of_Believers + Can_Stag + (SWIM | LEFTSUPERDASH | LEFTDASH + LEFTCLAW | WINGS + (LEFTDASH | ANYCLAW | SPELLAIRSTALL + $CASTSPELL[2]))"
-    },
-    {
-        "name": "RestingGrounds_12[bot1]",
-        "logic": "ORIG | Stag-Grey_Mourner + Can_Stag"
-    },
-    {
-        "name": "RestingGrounds_12[door_Mansion]",
-        "logic": "ORIG | Stag-Grey_Mourner + Can_Stag"
-    },
-    {
-        "name": "RestingGrounds_17[right1]",
-        "logic": "ORIG | Stag-Dreamshield + Can_Stag"
-    },
-    {
-        "name": "Room_Queen[left1]",
-        "logic": "ORIG | Stag-White_Lady + Can_Stag + ANYCLAW"
-    },
-    {
-        "name": "Ruins1_05[bot1]",
-        "logic": "ORIG | Stag-Office + Can_Stag"
-    },
-    {
-        "name": "Ruins1_05[bot2]",
-        "logic": "ORIG | Stag-Office + Can_Stag + (Lever-City_Above_Lemm_Upper?FALSE + (ANYCLAW | WINGS + ENEMYPOGOS) | (RIGHTCLAW | LEFTCLAW + (WINGS | ENEMYPOGOS) | WINGS + (LEFTCLAW | ENEMYPOGOS)))"
-    },
-    {
-        "name": "Ruins1_05c",
-        "logic": "ORIG | Stag-Triple_Gate + Can_Stag"
-    },
-    {
-        "name": "Ruins1_05c[top1]",
-        "logic": "ORIG | Stag-Triple_Gate + Can_Stag + (LEFTCLAW | WINGS + RIGHTCLAW)"
-    },
-    {
-        "name": "Ruins1_17[right1]",
-        "logic": "ORIG | Stag-Lower_Storerooms + Can_Stag"
-    },
-    {
-        "name": "Ruins1_17[top1]",
-        "logic": "ORIG | Stag-Lower_Storerooms + Can_Stag"
-    },
-    {
-        "name": "Ruins1_27[left1]",
-        "logic": "ORIG | Stag-Memorial + Can_Stag"
-    },
-    {
-        "name": "Ruins1_27[right1]",
-        "logic": "ORIG | Stag-Memorial + Can_Stag"
-    },
-    {
-        "name": "Ruins1_30",
-        "logic": "ORIG | Stag-Soul_Sanctum + Can_Stag"
-    },
-    {
-        "name": "Ruins2_10b[right2]",
-        "logic": "ORIG | Stag-East_Elevator + Can_Stag"
-    },
-    {
-        "name": "Ruins2_Watcher_Room[bot1]",
-        "logic": "ORIG | Stag-Watcher's_Spire + Can_Stag"
-    },
-    {
-        "name": "Sharp_Shadow",
-        "logic": "ORIG | Stag-Shadow_Gauntlet + Can_Stag + Plank-Sharp_Shadow?FALSE"
-    },
-    {
-        "name": "Simple_Key-Basin",
-        "logic": "ORIG | Stag-Mawlurks + Can_Stag"
-    },
-    {
-        "name": "Soul_Totem-420_Geo_Rock",
-        "logic": "ORIG | Stag-Buried_Treasure + Can_Stag + ANYCLAW + Broke_420_Rock_Quake_Floor_11 + Broke_420_Rock_Quake_Floor_10 + Broke_420_Rock_Quake_Floor_9"
-    },
-    {
-        "name": "Soul_Totem-Crossroads_Myla",
-        "logic": "ORIG | Stag-Myla + Can_Stag"
-    },
-    {
-        "name": "Soul_Totem-Crystallized_Mound",
-        "logic": "ORIG | Stag-Crystallised_Mound + Can_Stag"
-    },
-    {
-        "name": "Soul_Totem-Lower_Kingdom's_Edge_2",
-        "logic": "ORIG | Stag-Lower_Kingdom's_Edge + Can_Stag"
-    },
-    {
-        "name": "Soul_Totem-Oro_Dive_1",
-        "logic": "ORIG | Stag-East_Kingdom's_Edge + Can_Stag + WINGS + ANYCLAW + Broke_Oro_Quake_Floor_2"
-    },
-    {
-        "name": "Soul_Totem-Pale_Lurker",
-        "logic": "ORIG | Stag-Pale_Lurker + Can_Stag"
-    },
-    {
-        "name": "Soul_Totem-Path_of_Pain_Below_Lever",
-        "logic": "ORIG | Stag-Path_of_Pain_Lever + Can_Stag + Collapser-Path_of_Pain?TRUE"
-    },
-    {
-        "name": "Soul_Totem-Path_of_Pain_Hidden",
-        "logic": "ORIG | Stag-Path_of_Pain_Climb + Can_Stag + RIGHTDASH + WINGS + RIGHTCLAW"
-    },
-    {
-        "name": "Soul_Totem-Path_of_Pain_Left_of_Lever",
-        "logic": "ORIG | Stag-Path_of_Pain_Lever + Can_Stag + WINGS + RIGHTDASH + (LEFTDASH | PRECISEMOVEMENT)"
-    },
-    {
-        "name": "Soul_Totem-Pilgrim's_Way",
-        "logic": "ORIG | Stag-City_Gate + Can_Stag"
-    },
-    {
-        "name": "Soul_Totem-Waterways_Flukemarm",
-        "logic": "ORIG | Stag-Flukemarm + Can_Stag"
-    },
-    {
-        "name": "Soul_Totem-White_Palace_Left",
-        "logic": "ORIG | Stag-Lower_Left_Atrium + Can_Stag + (WINGS | (LEFTDASH | PRECISEMOVEMENT) + (RIGHTDASH | LEFTCLAW + RIGHTSUPERDASH))"
-    },
-    {
-        "name": "Void_Heart",
-        "logic": "ORIG | Stag-Birthplace + Can_Stag + DREAMNAIL + Shade_Gate-Void_Heart?RIGHTSHADOWDASH + (FULLCLAW | WINGS | OBSCURESKIPS + RIGHTCLAW | OBSCURESKIPS + LEFTCLAW + FULLSUPERDASH)"
-    },
-    {
-        "name": "Warp-White_Palace_Entrance_to_Palace_Grounds",
-        "logic": "ORIG | Stag-Palace_Entrance + Can_Stag"
-    },
-    {
-        "name": "Waterways_08[left1]",
-        "logic": "ORIG | Stag-Flukemarm + Can_Stag"
-    },
-    {
-        "name": "Waterways_13",
-        "logic": "ORIG | Stag-Isma's_Grove + Can_Stag"
-    },
-    {
-        "name": "Waterways_14[bot1]",
-        "logic": "ORIG | Stag-East_Waterways + Can_Stag"
-    },
-    {
-        "name": "Waterways_14[bot2]",
-        "logic": "ORIG | Stag-East_Waterways + Can_Stag + (ACID | RIGHTSUPERDASH)"
-    },
-    {
-        "name": "Weaversong",
-        "logic": "ORIG | Stag-Weavers'_Den + Can_Stag + (RIGHTCLAW | WINGS | LEFTCLAW + (RIGHTDASH | RIGHTSUPERDASH)) + Wall-Weaver's_Den_Secret?TRUE + (RIGHTDASH | WINGS)"
-    },
-    {
-        "name": "Whispering_Root-Spirits_Glade",
-        "logic": "ORIG | Shrine_of_Believers + (RIGHTCLAW | WINGS + (LEFTDASH | SPELLAIRSTALL + $CASTSPELL) | LEFTSHARPSHADOW + SPELLAIRSTALL + $CASTSPELL[3])"
-    },
-    {
-        "name": "White_Palace_03_hub",
-        "logic": "ORIG | Stag-Palace_Atrium + Can_Stag"
-    },
-    {
-        "name": "White_Palace_04[top1]",
-        "logic": "ORIG | Stag-Lower_Left_Atrium + Can_Stag + (WINGS | FULLCLAW + RIGHTSUPERDASH + (LEFTDASH | PRECISEMOVEMENT))"
-    },
-    {
-        "name": "White_Palace_07[bot1]",
-        "logic": "ORIG | Stag-Lower_Balcony + Can_Stag + (WINGS | LEFTCLAW + LEFTDASH)"
-    },
-    {
-        "name": "White_Palace_07[top1]",
-        "logic": "ORIG | Stag-Lower_Balcony + Can_Stag + WINGS"
-    },
-    {
-        "name": "White_Palace_09[right1]",
-        "logic": "ORIG | Stag-Nursery + Can_Stag + Dive_Floor-White_Palace_Nursery?FALSE + (ANYCLAW | WINGS) + RIGHTSUPERDASH"
-    },
-    {
-        "name": "White_Palace_12[bot1]",
-        "logic": "ORIG | Stag-Upper_Balcony + Can_Stag + (RIGHTDASH + Lever-Palace_Final?TRUE | LEFTCLAW + RIGHTSUPERDASH + DANGEROUSSKIPS)"
-    },
-    {
-        "name": "White_Palace_14[bot1]",
-        "logic": "ORIG | Stag-Upper_Left_Atrium + Can_Stag + (LEFTDASH | DANGEROUSSKIPS + DIFFICULTSKIPS + OBSCURESKIPS + DASHSPRINT)"
-    },
-    {
-        "name": "White_Palace_14[right1]",
-        "logic": "ORIG | Stag-Upper_Left_Atrium + Can_Stag + (OBSCURESKIPS + (WINGS | RIGHTDASH | RIGHTSUPERDASH + RIGHTCLAW) | FULLDASH + (WINGS | FULLCLAW | PRECISEMOVEMENT))"
-    },
-    {
-        "name": "White_Palace_15[right1]",
-        "logic": "ORIG | Stag-Right_Atrium_West + Can_Stag"
-    },
-    {
-        "name": "White_Palace_16[left1]",
-        "logic": "ORIG | Stag-Right_Atrium_East + Can_Stag + (LEFTDASH | LEFTCLAW | WINGS | LEFTSUPERDASH)"
-    },
-    {
-        "name": "White_Palace_16[left2]",
-        "logic": "ORIG | Stag-Right_Atrium_East + Can_Stag"
-    },
-    {
-        "name": "White_Palace_17[bot1]",
-        "logic": "ORIG | Stag-Path_of_Pain_Lever + Can_Stag + Collapser-Path_of_Pain?TRUE"
-    },
-    {
-        "name": "White_Palace_17[right1]",
-        "logic": "ORIG | Stag-Path_of_Pain_Lever + Can_Stag + Lever-Path_of_Pain"
-    },
-    {
-        "name": "White_Palace_19[top1]",
-        "logic": "ORIG | Stag-Path_of_Pain_Climb + Can_Stag + (WINGS | ANYCLAW)"
-    },
-    {
-        "name": "White_Palace_20[bot1]",
-        "logic": "ORIG | Stag-Path_of_Pain_Final + Can_Stag"
-    }
+  {
+    "name": "Abyss_02[bot1]",
+    "logic": "ORIG | Stag-Broken_Bridge + Can_Stag"
+  },
+  {
+    "name": "Abyss_02[right1]",
+    "logic": "ORIG | Stag-Broken_Bridge + Can_Stag + (RIGHTCLAW | WINGS | RIGHTDASH | RIGHTSUPERDASH | ENEMYPOGOS)"
+  },
+  {
+    "name": "Abyss_04",
+    "logic": "ORIG | Stag-Ancient_Basin + Can_Stag"
+  },
+  {
+    "name": "Abyss_06_Core",
+    "logic": "ORIG | Stag-The_Abyss + Can_Stag"
+  },
+  {
+    "name": "Abyss_09[right3]",
+    "logic": "ORIG | Stag-Void_Tendrils + Can_Stag"
+  },
+  {
+    "name": "Abyss_15[top1]",
+    "logic": "ORIG | Stag-Birthplace + Can_Stag + (LEFTDASH | LEFTSUPERDASH) + (ANYCLAW | WINGS + ENEMYPOGOS)"
+  },
+  {
+    "name": "Abyss_19[bot1]",
+    "logic": "ORIG | Abyss_19[left1]"
+  },
+  {
+    "name": "Abyss_19[bot2]",
+    "logic": "ORIG | Abyss_19[left1] + Plank-Broken_Vessel_Shortcut?TRUE"
+  },
+  {
+    "name": "Abyss_19[right1]",
+    "logic": "ORIG | Abyss_19[left1] + Plank-Broken_Vessel_Shortcut?TRUE"
+  },
+  {
+    "name": "Abyss_20[top1]",
+    "logic": "ORIG | Stag-Mawlurks + Can_Stag"
+  },
+  {
+    "name": "Abyss_21[right1]",
+    "logic": "ORIG | Stag-Monarch_Wings + Can_Stag"
+  },
+  {
+    "name": "Arcane_Egg-Birthplace",
+    "logic": "ORIG | Stag-Birthplace + Can_Stag + (LEFTDASH | LEFTSUPERDASH) + (ANYCLAW | WINGS)"
+  },
+  {
+    "name": "Baldur_Shell",
+    "logic": "ORIG | Stag-Baldur_Shell + Can_Stag"
+  },
+  {
+    "name": "Bench-Bretta",
+    "logic": "ORIG | Stag-Bretta + Can_Stag + $BENCHRESET"
+  },
+  {
+    "name": "Bench-Gardens_Cornifer",
+    "logic": "ORIG | Stag-Garden_Respite + Can_Stag + $BENCHRESET"
+  },
+  {
+    "name": "Bench-Quirrel",
+    "logic": "ORIG | Stag-Rafters_Lookout + Can_Stag + $BENCHRESET"
+  },
+  {
+    "name": "Boss_Essence-Failed_Champion",
+    "logic": "ORIG | Stag-False_Knight + Can_Stag + Defeated_False_Knight + Defeated_Failed_Champion + DREAMNAIL"
+  },
+  {
+    "name": "Cliffs_01",
+    "logic": "ORIG | Stag-Wasteland + Can_Stag"
+  },
+  {
+    "name": "Cliffs_02",
+    "logic": "ORIG | Stag-Gorb + Can_Stag + (LEFTDASH | WINGS | LEFTCLAW | ENEMYPOGOS)"
+  },
+  {
+    "name": "Cliffs_02[bot1]",
+    "logic": "ORIG | Stag-Gorb + Can_Stag + Plank-Cliff's_Pass?FALSE"
+  },
+  {
+    "name": "Cliffs_02[bot2]",
+    "logic": "ORIG | Stag-Gorb + Can_Stag"
+  },
+  {
+    "name": "Crossroads_10[left1]",
+    "logic": "ORIG | Stag-False_Knight + Can_Stag"
+  },
+  {
+    "name": "Crossroads_10[right1]",
+    "logic": "ORIG | Stag-False_Knight + Can_Stag + Defeated_False_Knight"
+  },
+  {
+    "name": "Crossroads_18[right1]",
+    "logic": "ORIG | Stag-Southwest_Crossroads + Can_Stag"
+  },
+  {
+    "name": "Crossroads_31[right1]",
+    "logic": "ORIG | Stag-East_Crossroads + Can_Stag"
+  },
+  {
+    "name": "Crossroads_38[right1]",
+    "logic": "ORIG | Stag-Grubfather + Can_Stag"
+  },
+  {
+    "name": "Crossroads_45[right1]",
+    "logic": "ORIG | Stag-Myla + Can_Stag"
+  },
+  {
+    "name": "Crossroads_46b[right1]",
+    "logic": "ORIG | Stag-Upper_Tram + Can_Stag"
+  },
+  {
+    "name": "Deepnest_16[bot1]",
+    "logic": "ORIG | Stag-Labyrinth + Can_Stag + (LEFTCLAW | WINGS + (RIGHTCLAW | $SHADESKIP | ENEMYPOGOS))"
+  },
+  {
+    "name": "Deepnest_16[left1]",
+    "logic": "ORIG | Stag-Labyrinth + Can_Stag + Collapser-Deepnest_By_Mantis_Lords_Path?TRUE + (LEFTCLAW | WINGS + (RIGHTCLAW | ENEMYPOGOS))"
+  },
+  {
+    "name": "Deepnest_26",
+    "logic": "ORIG | Stag-Failed_Tramway + Can_Stag + (WINGS | ANYCLAW)"
+  },
+  {
+    "name": "Deepnest_30[top1]",
+    "logic": "ORIG | Stag-Deep_Spring + Can_Stag + (ANYCLAW | WINGS)"
+  },
+  {
+    "name": "Deepnest_44[top1]",
+    "logic": "ORIG | Stag-Shadow_Gauntlet + Can_Stag + ANYCLAW"
+  },
+  {
+    "name": "Deepnest_45_v02[left1]",
+    "logic": "ORIG | Stag-Weavers'_Den + Can_Stag + (RIGHTCLAW | WINGS | LEFTCLAW + (RIGHTDASH | RIGHTSUPERDASH)) + Wall-Weaver's_Den_Secret?TRUE"
+  },
+  {
+    "name": "Deepnest_East_02[bot1]",
+    "logic": "ORIG | Stag-Lower_Kingdom's_Edge + Can_Stag + (LEFTDASH | WINGS | RIGHTCLAW | LEFTSUPERDASH | ACID | SPELLAIRSTALL + $CASTSPELL)"
+  },
+  {
+    "name": "Deepnest_East_04",
+    "logic": "ORIG | Stag-Bardoon + Can_Stag"
+  },
+  {
+    "name": "Deepnest_East_04[left2]",
+    "logic": "ORIG | Stag-Bardoon + Can_Stag"
+  },
+  {
+    "name": "Deepnest_East_04[right2]",
+    "logic": "ORIG | Stag-Bardoon + Can_Stag"
+  },
+  {
+    "name": "Deepnest_East_06[left1]",
+    "logic": "ORIG | Stag-Hoppers + Can_Stag"
+  },
+  {
+    "name": "Deepnest_East_11",
+    "logic": "ORIG | Stag-Camp + Can_Stag"
+  },
+  {
+    "name": "Deepnest_East_11[bot1]",
+    "logic": "ORIG | Stag-Camp + Can_Stag"
+  },
+  {
+    "name": "Deepnest_East_11[left1]",
+    "logic": "ORIG | Stag-Camp + Can_Stag + (LEFTCLAW + RIGHTDASH | RIGHTCLAW | WINGS)"
+  },
+  {
+    "name": "Deepnest_East_14[top2]",
+    "logic": "ORIG | Stag-East_Kingdom's_Edge + Can_Stag + WINGS + ANYCLAW + Broke_Oro_Quake_Floor_2"
+  },
+  {
+    "name": "Deepnest_East_14b[right1]",
+    "logic": "ORIG | Stag-Quick_Slash + Can_Stag"
+  },
+  {
+    "name": "Deepnest_East_14b[top1]",
+    "logic": "ORIG | Stag-Quick_Slash + Can_Stag + (LEFTCLAW | WINGS | ENEMYPOGOS)"
+  },
+  {
+    "name": "Deepnest_East_17[left1]",
+    "logic": "ORIG | Stag-Buried_Treasure + Can_Stag + ANYCLAW + Broke_420_Rock_Quake_Floor_1 + Broke_420_Rock_Quake_Floor_2 + Broke_420_Rock_Quake_Floor_3 + Broke_420_Rock_Quake_Floor_4 + Broke_420_Rock_Quake_Floor_5 + Broke_420_Rock_Quake_Floor_6 + Broke_420_Rock_Quake_Floor_7 + Broke_420_Rock_Quake_Floor_8 + Broke_420_Rock_Quake_Floor_9 + Broke_420_Rock_Quake_Floor_10 + Broke_420_Rock_Quake_Floor_11"
+  },
+  {
+    "name": "Descending_Dark",
+    "logic": "ORIG | Stag-Crystallised_Mound + Can_Stag"
+  },
+  {
+    "name": "Dreamshield",
+    "logic": "ORIG | Stag-Dreamshield + Can_Stag"
+  },
+  {
+    "name": "Fungus1_01[left1]",
+    "logic": "ORIG | Stag-Waterfall_East + Can_Stag"
+  },
+  {
+    "name": "Fungus1_01[right1]",
+    "logic": "ORIG | Stag-Waterfall_East + Can_Stag"
+  },
+  {
+    "name": "Fungus1_02[right1]",
+    "logic": "ORIG | Fungus1_02"
+  },
+  {
+    "name": "Fungus1_02[right2]",
+    "logic": "ORIG | Fungus1_02"
+  },
+  {
+    "name": "Fungus1_03[bot1]",
+    "logic": "ORIG | Fungus1_03"
+  },
+  {
+    "name": "Fungus1_03[left1]",
+    "logic": "ORIG | Fungus1_03"
+  },
+  {
+    "name": "Fungus1_03[right1]",
+    "logic": "ORIG | Fungus1_03"
+  },
+  {
+    "name": "Fungus1_07[left1]",
+    "logic": "ORIG | Fungus1_07"
+  },
+  {
+    "name": "Fungus1_07[right1]",
+    "logic": "ORIG | Fungus1_07"
+  },
+  {
+    "name": "Fungus1_07[top1]",
+    "logic": "ORIG | Fungus1_07"
+  },
+  {
+    "name": "Fungus1_11",
+    "logic": "ORIG | Stag-Gulkas + Can_Stag"
+  },
+  {
+    "name": "Fungus1_13[right1]",
+    "logic": "ORIG | Stag-Durandoos + Can_Stag"
+  },
+  {
+    "name": "Fungus1_24[left1]",
+    "logic": "ORIG | Stag-Garden_Respite + Can_Stag"
+  },
+  {
+    "name": "Fungus1_28[left1]",
+    "logic": "ORIG | Stag-Baldur_Shell + Can_Stag + (LEFTCLAW | RIGHTCLAW + WINGS)"
+  },
+  {
+    "name": "Fungus1_28[left2]",
+    "logic": "ORIG | Stag-Baldur_Shell + Can_Stag + (LEFTCLAW | RIGHTCLAW + WINGS)"
+  },
+  {
+    "name": "Fungus1_30",
+    "logic": "ORIG | Stag-Artist's_Approach + Can_Stag"
+  },
+  {
+    "name": "Fungus1_32[bot1]",
+    "logic": "ORIG | Fungus1_32"
+  },
+  {
+    "name": "Fungus1_32[left1]",
+    "logic": "ORIG | Fungus1_32"
+  },
+  {
+    "name": "Fungus1_32[top1]",
+    "logic": "ORIG | Fungus1_32"
+  },
+  {
+    "name": "Fungus1_36[left1]",
+    "logic": "ORIG | Stag-Stone_Sanctuary + Can_Stag"
+  },
+  {
+    "name": "Fungus2_07[left1]",
+    "logic": "ORIG | Stag-Upper_Wastes + Can_Stag"
+  },
+  {
+    "name": "Fungus2_07[right1]",
+    "logic": "ORIG | Stag-Upper_Wastes + Can_Stag"
+  },
+  {
+    "name": "Fungus2_08[left1]",
+    "logic": "ORIG | Stag-Elder_Hu + Can_Stag"
+  },
+  {
+    "name": "Fungus2_08[left2]",
+    "logic": "ORIG | Stag-Elder_Hu + Can_Stag"
+  },
+  {
+    "name": "Fungus2_08[right1]",
+    "logic": "ORIG | Stag-Elder_Hu + Can_Stag"
+  },
+  {
+    "name": "Fungus2_10[bot1]",
+    "logic": "ORIG | Stag-Pilgrim's_Way + Can_Stag"
+  },
+  {
+    "name": "Fungus2_10[right1]",
+    "logic": "ORIG | Stag-Pilgrim's_Way + Can_Stag"
+  },
+  {
+    "name": "Fungus2_10[right2]",
+    "logic": "ORIG | Stag-Pilgrim's_Way + Can_Stag"
+  },
+  {
+    "name": "Fungus2_11",
+    "logic": "ORIG | Stag-Fungal_Nexus + Can_Stag"
+  },
+  {
+    "name": "Fungus2_12[bot1]",
+    "logic": "ORIG | Stag-Mantis_Outskirts + Can_Stag"
+  },
+  {
+    "name": "Fungus2_13",
+    "logic": "ORIG | Stag-Bretta + Can_Stag + (RIGHTDASH | RIGHTSUPERDASH | ANYCLAW | WINGS | ENEMYPOGOS | PRECISEMOVEMENT)"
+  },
+  {
+    "name": "Fungus2_13[left3]",
+    "logic": "ORIG | Stag-Bretta + Can_Stag"
+  },
+  {
+    "name": "Fungus2_15",
+    "logic": "ORIG | Stag-Mantis_Village + Can_Stag"
+  },
+  {
+    "name": "Fungus2_15[top3]",
+    "logic": "ORIG | Stag-Mantis_Village + Can_Stag + (WINGS | LEFTCLAW + (RIGHTCLAW | Lever-Mantis_Lords_Middle_Left?FALSE | ENEMYPOGOS))"
+  },
+  {
+    "name": "Fungus2_21[left1]",
+    "logic": "ORIG | Stag-City_Gate + Can_Stag + ((ACID | Lever-Pilgrim's_Way_Left?FALSE) | (RIGHTDASH | WINGS) + (Lever-Pilgrim's_Way_Left?TRUE | LEFTSUPERDASH | (FULLCLAW | WINGS + ANYCLAW) + LEFTDASH))"
+  },
+  {
+    "name": "Fungus2_28[left1]",
+    "logic": "ORIG | Stag-Fungal_Colony + Can_Stag"
+  },
+  {
+    "name": "Fungus2_28[left2]",
+    "logic": "ORIG | Stag-Fungal_Colony + Can_Stag"
+  },
+  {
+    "name": "Fungus2_29",
+    "logic": "ORIG | Stag-Fungal_Core + Can_Stag + (ANYCLAW | WINGS)"
+  },
+  {
+    "name": "Fungus2_29[bot1]",
+    "logic": "ORIG | Stag-Fungal_Core + Can_Stag"
+  },
+  {
+    "name": "Fungus2_29[right1]",
+    "logic": "ORIG | Stag-Fungal_Core + Can_Stag + Plank-Fungal_Core?TRUE"
+  },
+  {
+    "name": "Fungus2_30[bot1]",
+    "logic": "ORIG | Stag-Fungal_Elder + Can_Stag"
+  },
+  {
+    "name": "Fungus2_30[top1]",
+    "logic": "ORIG | Stag-Fungal_Elder + Can_Stag + (RIGHTCLAW | LEFTCLAW + (LEFTDASH | LEFTSUPERDASH | WINGS))"
+  },
+  {
+    "name": "Fungus3_04",
+    "logic": "ORIG | Stag-Mantis_Petras + Can_Stag"
+  },
+  {
+    "name": "Fungus3_22",
+    "logic": "ORIG | Stag-Upper_Gardens + Can_Stag"
+  },
+  {
+    "name": "Fungus3_25b[left1]",
+    "logic": "ORIG | Stag-East_Fog_Canyon + Can_Stag"
+  },
+  {
+    "name": "Fungus3_25b[right1]",
+    "logic": "ORIG | Stag-East_Fog_Canyon + Can_Stag"
+  },
+  {
+    "name": "Fungus3_30[bot1]",
+    "logic": "ORIG | Stag-West_Fog_Canyon + Can_Stag"
+  },
+  {
+    "name": "Fungus3_39[left1]",
+    "logic": "ORIG | Stag-Love_Key + Can_Stag + (ANYCLAW | WINGS)"
+  },
+  {
+    "name": "Fungus3_48[bot1]",
+    "logic": "ORIG | Stag-Loodles + Can_Stag"
+  },
+  {
+    "name": "Fungus3_archive[bot1]",
+    "logic": "ORIG | Stag-Archives_Entrance + Can_Stag"
+  },
+  {
+    "name": "Fungus3_archive[left1]",
+    "logic": "ORIG | Stag-Archives_Entrance + Can_Stag"
+  },
+  {
+    "name": "Geo_Chest-Weavers_Den",
+    "logic": "ORIG | Stag-Weavers'_Den + Can_Stag + (RIGHTCLAW | WINGS | LEFTCLAW + (RIGHTDASH | RIGHTSUPERDASH)) + Wall-Weaver's_Den_Secret?TRUE"
+  },
+  {
+    "name": "Geo_Rock-Abyss_1",
+    "logic": "ORIG | Stag-The_Abyss + Can_Stag + (RIGHTDASH + FULLCLAW | WINGS)"
+  },
+  {
+    "name": "Geo_Rock-Abyss_2",
+    "logic": "ORIG | Stag-The_Abyss + Can_Stag + (RIGHTDASH + FULLCLAW | WINGS)"
+  },
+  {
+    "name": "Geo_Rock-Abyss_3",
+    "logic": "ORIG | Stag-The_Abyss + Can_Stag"
+  },
+  {
+    "name": "Geo_Rock-Crossroads_Above_False_Knight",
+    "logic": "ORIG | Stag-False_Knight + Can_Stag + Defeated_False_Knight"
+  },
+  {
+    "name": "Geo_Rock-Crossroads_Before_Fungal",
+    "logic": "ORIG | Stag-Southwest_Crossroads + Can_Stag"
+  },
+  {
+    "name": "Geo_Rock-Deepnest_By_Mantis_Lords_Requires_Claw_1",
+    "logic": "ORIG | Stag-Labyrinth + Can_Stag + (ANYCLAW | WINGS | DAMAGEBOOSTS + $TAKEDAMAGE)"
+  },
+  {
+    "name": "Geo_Rock-Deepnest_By_Mantis_Lords_Requires_Claw_2",
+    "logic": "ORIG | Stag-Labyrinth + Can_Stag"
+  },
+  {
+    "name": "Geo_Rock-Deepnest_By_Mantis_Lords_Requires_Claw_3",
+    "logic": "ORIG | Stag-Labyrinth + Can_Stag"
+  },
+  {
+    "name": "Geo_Rock-Fungal_Below_Pilgrim's_Way",
+    "logic": "ORIG | Stag-Fungal_Nexus + Can_Stag"
+  },
+  {
+    "name": "Geo_Rock-Fungal_Core_Entrance",
+    "logic": "ORIG | Stag-Fungal_Core + Can_Stag"
+  },
+  {
+    "name": "Geo_Rock-Greenpath_Below_Skip_Squit",
+    "logic": "ORIG | Fungus1_02"
+  },
+  {
+    "name": "Geo_Rock-Greenpath_Second_Skip_Fool_Eater",
+    "logic": "ORIG | Fungus1_03"
+  },
+  {
+    "name": "Geo_Rock-Greenpath_Second_Skip_Lower",
+    "logic": "ORIG | Fungus1_03"
+  },
+  {
+    "name": "Geo_Rock-Greenpath_Skip_Squit",
+    "logic": "ORIG | Fungus1_02"
+  },
+  {
+    "name": "Geo_Rock-Hive_Stash",
+    "logic": "ORIG | Stag-Stash + Can_Stag"
+  },
+  {
+    "name": "Geo_Rock-Kingdom's_Edge_Above_420_Geo_Rock",
+    "logic": "ORIG | Stag-Buried_Treasure + Can_Stag + ANYCLAW + Broke_420_Rock_Quake_Floor_11 + Broke_420_Rock_Quake_Floor_10 + Broke_420_Rock_Quake_Floor_9 + Broke_420_Rock_Quake_Floor_8 + Broke_420_Rock_Quake_Floor_7 + Broke_420_Rock_Quake_Floor_6 + Broke_420_Rock_Quake_Floor_5 + Broke_420_Rock_Quake_Floor_4 + Broke_420_Rock_Quake_Floor_3"
+  },
+  {
+    "name": "Geo_Rock-Kingdom's_Edge_420_Geo_Rock",
+    "logic": "ORIG | Stag-Buried_Treasure + Can_Stag"
+  },
+  {
+    "name": "Geo_Rock-Love_Key",
+    "logic": "ORIG | Stag-Love_Key + Can_Stag"
+  },
+  {
+    "name": "GG_Lurker[left1]",
+    "logic": "ORIG | Stag-Pale_Lurker + Can_Stag + (WINGS + LEFTCLAW | Defeated_Pale_Lurker + (LEFTDASH | LEFTSUPERDASH | WINGS | LEFTCLAW))"
+  },
+  {
+    "name": "Grimmkin_Flame-Crystal_Peak",
+    "logic": "ORIG | Stag-Crystal_Corridor + Can_Stag + GRIMMCHILD"
+  },
+  {
+    "name": "Grub-Crossroads_Spike",
+    "logic": "ORIG | Stag-East_Crossroads + Can_Stag"
+  },
+  {
+    "name": "Grub-Crystallized_Mound",
+    "logic": "ORIG | Stag-Crystallised_Mound + Can_Stag"
+  },
+  {
+    "name": "Grub-Waterways_Requires_Tram",
+    "logic": "ORIG | Stag-East_Waterways + Can_Stag + (RIGHTSUPERDASH + WINGS + (RIGHTCLAW | LEFTCLAW + ENEMYPOGOS | ENEMYPOGOS + DANGEROUSSKIPS) | ACID + (RIGHTCLAW | LEFTCLAW + WINGS | WINGS + ENEMYPOGOS + DANGEROUSSKIPS))"
+  },
+  {
+    "name": "Hallownest_Seal-Deepnest_By_Mantis_Lords",
+    "logic": "ORIG | Stag-Labyrinth + Can_Stag + (LEFTCLAW + (WINGS | RIGHTDASH) | WINGS + (RIGHTCLAW | ENEMYPOGOS))"
+  },
+  {
+    "name": "Hive_01[left1]",
+    "logic": "ORIG | Stag-Hive_Entryway + Can_Stag"
+  },
+  {
+    "name": "Hive_02[left3]",
+    "logic": "ORIG | Stag-Honey_Tree + Can_Stag"
+  },
+  {
+    "name": "Hive_03[bot1]",
+    "logic": "ORIG | Stag-Stash + Can_Stag + (RIGHTCLAW | (LEFTCLAW | WINGS) + ENEMYPOGOS)"
+  },
+  {
+    "name": "Hive_03[right1]",
+    "logic": "ORIG | Stag-Stash + Can_Stag + (RIGHTCLAW | (LEFTCLAW | WINGS) + ENEMYPOGOS)"
+  },
+  {
+    "name": "Hive_03_c",
+    "logic": "ORIG | Stag-Library + Can_Stag"
+  },
+  {
+    "name": "Journal_Entry-Charged_Lumafly",
+    "logic": "ORIG | Stag-Teacher's_Archives + Can_Stag + (ACID + (RIGHTCLAW | WINGS + LEFTCLAW) | ACIDSKIPS + RIGHTSHARPSHADOW + WINGS + SPELLAIRSTALL + $CASTSPELL[2] + RIGHTCLAW + LEFTSUPERDASH)"
+  },
+  {
+    "name": "Journal_Entry-Void_Tendrils",
+    "logic": "ORIG | Stag-Void_Tendrils + Can_Stag"
+  },
+  {
+    "name": "King_Fragment",
+    "logic": "ORIG | Stag-Nursery + Can_Stag + Dive_Floor-White_Palace_Nursery?FALSE + (ANYCLAW | WINGS)"
+  },
+  {
+    "name": "King's_Idol-Glade_of_Hope",
+    "logic": "ORIG | Shrine_of_Believers"
+  },
+  {
+    "name": "Lever-Path_of_Pain",
+    "logic": "ORIG | Stag-Path_of_Pain_Lever + Can_Stag"
+  },
+  {
+    "name": "Lore_Tablet-Archives_Right",
+    "logic": "ORIG | (READ ? TRUE) + Stag-Teacher's_Archives + Can_Stag + (ANYCLAW | $SHRIEKPOGO[2])"
+  },
+  {
+    "name": "Lore_Tablet-City_Entrance",
+    "logic": "ORIG | (READ ? TRUE) + Stag-Rafters_Lookout + Can_Stag"
+  },
+  {
+    "name": "Lore_Tablet-Fungal_Wastes_Hidden",
+    "logic": "ORIG | (READ ? TRUE) + Stag-Upper_Wastes + Can_Stag + SPORESHROOM"
+  },
+  {
+    "name": "Lore_Tablet-Greenpath_Lifeblood",
+    "logic": "ORIG | (READ ? TRUE) + Stag-Moss_Knight + Can_Stag"
+  },
+  {
+    "name": "Lore_Tablet-Kingdom's_Edge",
+    "logic": "ORIG | Stag-Buried_Treasure + Can_Stag + ANYCLAW + SPORESHROOM + Broke_420_Rock_Quake_Floor_11 + Broke_420_Rock_Quake_Floor_10 + Broke_420_Rock_Quake_Floor_9 + Broke_420_Rock_Quake_Floor_8 + Broke_420_Rock_Quake_Floor_7 + Broke_420_Rock_Quake_Floor_6"
+  },
+  {
+    "name": "Mask_Shard-Stone_Sanctuary",
+    "logic": "ORIG | Stag-Stone_Sanctuary + Can_Stag"
+  },
+  {
+    "name": "Mines_02",
+    "logic": "ORIG | Stag-Mine_Entrance + Can_Stag"
+  },
+  {
+    "name": "Mines_10[bot1]",
+    "logic": "ORIG | Stag-Crystal_Corridor + Can_Stag + (FULLCLAW + LEFTSUPERDASH | WINGS + LEFTDASH + LEFTCLAW + (RIGHTCLAW | LEFTSUPERDASH + SPELLAIRSTALL + $CASTSPELL))"
+  },
+  {
+    "name": "Mines_10[left1]",
+    "logic": "ORIG | Stag-Crystal_Corridor + Can_Stag + (FULLCLAW + LEFTSUPERDASH | WINGS + LEFTDASH + LEFTCLAW + (RIGHTCLAW | LEFTSUPERDASH + SPELLAIRSTALL + $CASTSPELL))"
+  },
+  {
+    "name": "Mines_10[right1]",
+    "logic": "ORIG | Stag-Crystal_Corridor + Can_Stag + (RIGHTSUPERDASH | RIGHTDASH + WINGS + (RIGHTCLAW + SPELLAIRSTALL + $CASTSPELL[3] | $SHADESKIP))"
+  },
+  {
+    "name": "Mines_13[bot1]",
+    "logic": "ORIG | Stag-Overlook + Can_Stag"
+  },
+  {
+    "name": "Mines_13[right1]",
+    "logic": "ORIG | Stag-Overlook + Can_Stag"
+  },
+  {
+    "name": "Mines_20",
+    "logic": "ORIG | Stag-Crystal_Peak + Can_Stag + ANYCLAW"
+  },
+  {
+    "name": "Mines_20[bot1]",
+    "logic": "ORIG | Stag-Crystal_Peak + Can_Stag + (Lever-Crystal_Peak_Tall_Room_Upper?TRUE + Lever-Crystal_Peak_Tall_Room_Middle?TRUE | Lever-Crystal_Peak_Tall_Room_Lower?TRUE)"
+  },
+  {
+    "name": "Mines_20[left2]",
+    "logic": "ORIG | Stag-Crystal_Peak + Can_Stag + Lever-Crystal_Peak_Tall_Room_Upper?TRUE"
+  },
+  {
+    "name": "Mines_20[left3]",
+    "logic": "ORIG | Stag-Crystal_Peak + Can_Stag + (Lever-Crystal_Peak_Tall_Room_Upper?TRUE + Lever-Crystal_Peak_Tall_Room_Middle?TRUE | Lever-Crystal_Peak_Tall_Room_Lower?TRUE)"
+  },
+  {
+    "name": "Mines_20[right2]",
+    "logic": "ORIG | Stag-Crystal_Peak + Can_Stag"
+  },
+  {
+    "name": "Mines_34[bot1]",
+    "logic": "ORIG | Stag-Hallownest's_Crown + Can_Stag"
+  },
+  {
+    "name": "Mines_35[left1]",
+    "logic": "ORIG | Stag-Crystallised_Mound + Can_Stag + Plank-Crystallized_Mound?TRUE + (LEFTDASH | LEFTSUPERDASH | LEFTCLAW | WINGS | (FIREBALLSKIPS + (RIGHTFIREBALL | SCREAM)) + $CASTSPELL[3])"
+  },
+  {
+    "name": "Monomon",
+    "logic": "ORIG | Stag-Teacher's_Archives + Can_Stag + DREAMNAIL + (ACID | LEFTSUPERDASH + RIGHTCLAW) + (LEFTCLAW | WINGS + RIGHTCLAW)"
+  },
+  {
+    "name": "Pale_Ore-Basin",
+    "logic": "ORIG | Stag-Lower_Tramway + Can_Stag"
+  },
+  {
+    "name": "Queen_Fragment",
+    "logic": "ORIG | Stag-White_Lady + Can_Stag"
+  },
+  {
+    "name": "Queen's_Gardens_Map",
+    "logic": "ORIG | Stag-Garden_Respite + Can_Stag"
+  },
+  {
+    "name": "Quick_Slash",
+    "logic": "ORIG | Stag-Quick_Slash + Can_Stag"
+  },
+  {
+    "name": "RestingGrounds_08[left1]",
+    "logic": "ORIG | Stag-Shrine_of_Believers + Can_Stag + (SWIM | LEFTSUPERDASH | LEFTDASH + LEFTCLAW | WINGS + (LEFTDASH | ANYCLAW | SPELLAIRSTALL + $CASTSPELL[2]))"
+  },
+  {
+    "name": "RestingGrounds_12[bot1]",
+    "logic": "ORIG | Stag-Grey_Mourner + Can_Stag"
+  },
+  {
+    "name": "RestingGrounds_12[door_Mansion]",
+    "logic": "ORIG | Stag-Grey_Mourner + Can_Stag"
+  },
+  {
+    "name": "RestingGrounds_17[right1]",
+    "logic": "ORIG | Stag-Dreamshield + Can_Stag"
+  },
+  {
+    "name": "Room_Queen[left1]",
+    "logic": "ORIG | Stag-White_Lady + Can_Stag + ANYCLAW"
+  },
+  {
+    "name": "Ruins1_05[bot1]",
+    "logic": "ORIG | Stag-Office + Can_Stag"
+  },
+  {
+    "name": "Ruins1_05[bot2]",
+    "logic": "ORIG | Stag-Office + Can_Stag + (Lever-City_Above_Lemm_Upper?FALSE + (ANYCLAW | WINGS + ENEMYPOGOS) | (RIGHTCLAW | LEFTCLAW + (WINGS | ENEMYPOGOS) | WINGS + (LEFTCLAW | ENEMYPOGOS)))"
+  },
+  {
+    "name": "Ruins1_05c",
+    "logic": "ORIG | Stag-Triple_Gate + Can_Stag"
+  },
+  {
+    "name": "Ruins1_05c[top1]",
+    "logic": "ORIG | Stag-Triple_Gate + Can_Stag + (LEFTCLAW | WINGS + RIGHTCLAW)"
+  },
+  {
+    "name": "Ruins1_17[right1]",
+    "logic": "ORIG | Stag-Lower_Storerooms + Can_Stag"
+  },
+  {
+    "name": "Ruins1_17[top1]",
+    "logic": "ORIG | Stag-Lower_Storerooms + Can_Stag"
+  },
+  {
+    "name": "Ruins1_27[left1]",
+    "logic": "ORIG | Stag-Memorial + Can_Stag"
+  },
+  {
+    "name": "Ruins1_27[right1]",
+    "logic": "ORIG | Stag-Memorial + Can_Stag"
+  },
+  {
+    "name": "Ruins1_30",
+    "logic": "ORIG | Stag-Soul_Sanctum + Can_Stag"
+  },
+  {
+    "name": "Ruins2_10b[right2]",
+    "logic": "ORIG | Stag-East_Elevator + Can_Stag"
+  },
+  {
+    "name": "Ruins2_Watcher_Room[bot1]",
+    "logic": "ORIG | Stag-Watcher's_Spire + Can_Stag"
+  },
+  {
+    "name": "Sharp_Shadow",
+    "logic": "ORIG | Stag-Shadow_Gauntlet + Can_Stag + Plank-Sharp_Shadow?FALSE"
+  },
+  {
+    "name": "Simple_Key-Basin",
+    "logic": "ORIG | Stag-Mawlurks + Can_Stag"
+  },
+  {
+    "name": "Soul_Totem-420_Geo_Rock",
+    "logic": "ORIG | Stag-Buried_Treasure + Can_Stag + ANYCLAW + Broke_420_Rock_Quake_Floor_11 + Broke_420_Rock_Quake_Floor_10 + Broke_420_Rock_Quake_Floor_9"
+  },
+  {
+    "name": "Soul_Totem-Crossroads_Myla",
+    "logic": "ORIG | Stag-Myla + Can_Stag"
+  },
+  {
+    "name": "Soul_Totem-Crystallized_Mound",
+    "logic": "ORIG | Stag-Crystallised_Mound + Can_Stag"
+  },
+  {
+    "name": "Soul_Totem-Lower_Kingdom's_Edge_2",
+    "logic": "ORIG | Stag-Lower_Kingdom's_Edge + Can_Stag"
+  },
+  {
+    "name": "Soul_Totem-Oro_Dive_1",
+    "logic": "ORIG | Stag-East_Kingdom's_Edge + Can_Stag + WINGS + ANYCLAW + Broke_Oro_Quake_Floor_2"
+  },
+  {
+    "name": "Soul_Totem-Pale_Lurker",
+    "logic": "ORIG | Stag-Pale_Lurker + Can_Stag"
+  },
+  {
+    "name": "Soul_Totem-Path_of_Pain_Below_Lever",
+    "logic": "ORIG | Stag-Path_of_Pain_Lever + Can_Stag + Collapser-Path_of_Pain?TRUE"
+  },
+  {
+    "name": "Soul_Totem-Path_of_Pain_Hidden",
+    "logic": "ORIG | Stag-Path_of_Pain_Climb + Can_Stag + RIGHTDASH + WINGS + RIGHTCLAW"
+  },
+  {
+    "name": "Soul_Totem-Path_of_Pain_Left_of_Lever",
+    "logic": "ORIG | Stag-Path_of_Pain_Lever + Can_Stag + WINGS + RIGHTDASH + (LEFTDASH | PRECISEMOVEMENT)"
+  },
+  {
+    "name": "Soul_Totem-Pilgrim's_Way",
+    "logic": "ORIG | Stag-City_Gate + Can_Stag"
+  },
+  {
+    "name": "Soul_Totem-Waterways_Flukemarm",
+    "logic": "ORIG | Stag-Flukemarm + Can_Stag"
+  },
+  {
+    "name": "Soul_Totem-White_Palace_Left",
+    "logic": "ORIG | Stag-Lower_Left_Atrium + Can_Stag + (WINGS | (LEFTDASH | PRECISEMOVEMENT) + (RIGHTDASH | LEFTCLAW + RIGHTSUPERDASH))"
+  },
+  {
+    "name": "Void_Heart",
+    "logic": "ORIG | Stag-Birthplace + Can_Stag + DREAMNAIL + Shade_Gate-Void_Heart?RIGHTSHADOWDASH + (FULLCLAW | WINGS | OBSCURESKIPS + RIGHTCLAW | OBSCURESKIPS + LEFTCLAW + FULLSUPERDASH)"
+  },
+  {
+    "name": "Warp-White_Palace_Entrance_to_Palace_Grounds",
+    "logic": "ORIG | Stag-Palace_Entrance + Can_Stag"
+  },
+  {
+    "name": "Waterways_08[left1]",
+    "logic": "ORIG | Stag-Flukemarm + Can_Stag"
+  },
+  {
+    "name": "Waterways_13",
+    "logic": "ORIG | Stag-Isma's_Grove + Can_Stag"
+  },
+  {
+    "name": "Waterways_14[bot1]",
+    "logic": "ORIG | Stag-East_Waterways + Can_Stag"
+  },
+  {
+    "name": "Waterways_14[bot2]",
+    "logic": "ORIG | Stag-East_Waterways + Can_Stag + (ACID | RIGHTSUPERDASH)"
+  },
+  {
+    "name": "Weaversong",
+    "logic": "ORIG | Stag-Weavers'_Den + Can_Stag + (RIGHTCLAW | WINGS | LEFTCLAW + (RIGHTDASH | RIGHTSUPERDASH)) + Wall-Weaver's_Den_Secret?TRUE + (RIGHTDASH | WINGS)"
+  },
+  {
+    "name": "Whispering_Root-Spirits_Glade",
+    "logic": "ORIG | Shrine_of_Believers + (RIGHTCLAW | WINGS + (LEFTDASH | SPELLAIRSTALL + $CASTSPELL) | LEFTSHARPSHADOW + SPELLAIRSTALL + $CASTSPELL[3])"
+  },
+  {
+    "name": "White_Palace_03_hub",
+    "logic": "ORIG | Stag-Palace_Atrium + Can_Stag"
+  },
+  {
+    "name": "White_Palace_04[top1]",
+    "logic": "ORIG | Stag-Lower_Left_Atrium + Can_Stag + (WINGS | FULLCLAW + RIGHTSUPERDASH + (LEFTDASH | PRECISEMOVEMENT))"
+  },
+  {
+    "name": "White_Palace_07[bot1]",
+    "logic": "ORIG | Stag-Lower_Balcony + Can_Stag + (WINGS | LEFTCLAW + LEFTDASH)"
+  },
+  {
+    "name": "White_Palace_07[top1]",
+    "logic": "ORIG | Stag-Lower_Balcony + Can_Stag + WINGS"
+  },
+  {
+    "name": "White_Palace_09[right1]",
+    "logic": "ORIG | Stag-Nursery + Can_Stag + Dive_Floor-White_Palace_Nursery?FALSE + (ANYCLAW | WINGS) + RIGHTSUPERDASH"
+  },
+  {
+    "name": "White_Palace_12[bot1]",
+    "logic": "ORIG | Stag-Upper_Balcony + Can_Stag + (RIGHTDASH + Lever-Palace_Final?TRUE | LEFTCLAW + RIGHTSUPERDASH + DANGEROUSSKIPS)"
+  },
+  {
+    "name": "White_Palace_14[bot1]",
+    "logic": "ORIG | Stag-Upper_Left_Atrium + Can_Stag + (LEFTDASH | DANGEROUSSKIPS + DIFFICULTSKIPS + OBSCURESKIPS + DASHSPRINT)"
+  },
+  {
+    "name": "White_Palace_14[right1]",
+    "logic": "ORIG | Stag-Upper_Left_Atrium + Can_Stag + (OBSCURESKIPS + (WINGS | RIGHTDASH | RIGHTSUPERDASH + RIGHTCLAW) | FULLDASH + (WINGS | FULLCLAW | PRECISEMOVEMENT))"
+  },
+  {
+    "name": "White_Palace_15[right1]",
+    "logic": "ORIG | Stag-Right_Atrium_West + Can_Stag"
+  },
+  {
+    "name": "White_Palace_16[left1]",
+    "logic": "ORIG | Stag-Right_Atrium_East + Can_Stag + (LEFTDASH | LEFTCLAW | WINGS | LEFTSUPERDASH)"
+  },
+  {
+    "name": "White_Palace_16[left2]",
+    "logic": "ORIG | Stag-Right_Atrium_East + Can_Stag"
+  },
+  {
+    "name": "White_Palace_17[bot1]",
+    "logic": "ORIG | Stag-Path_of_Pain_Lever + Can_Stag + Collapser-Path_of_Pain?TRUE"
+  },
+  {
+    "name": "White_Palace_17[right1]",
+    "logic": "ORIG | Stag-Path_of_Pain_Lever + Can_Stag + Lever-Path_of_Pain"
+  },
+  {
+    "name": "White_Palace_19[top1]",
+    "logic": "ORIG | Stag-Path_of_Pain_Climb + Can_Stag + (WINGS | ANYCLAW)"
+  },
+  {
+    "name": "White_Palace_20[bot1]",
+    "logic": "ORIG | Stag-Path_of_Pain_Final + Can_Stag"
+  }
 ]

@@ -72,7 +72,7 @@
   {
     "name": "Deepnest_East_02",
     "old": "Deepnest_East_02[bot1]",
-    "replacement": "Deepnest_East_02[bot1] | Stag-Lower_Kingdom's_Edge + Can_Stag + (LEFTDASH | WINGS | LEFTSUPERDASH | ACID | SPELLAIRSTALL + $CASTSPELL)"
+    "replacement": "Deepnest_East_02[bot1] | Stag-Lower_Kingdom's_Edge + Can_Stag + (LEFTDASH | WINGS | RIGHTCLAW | LEFTSUPERDASH | ACID | SPELLAIRSTALL + $CASTSPELL)"
   },
   {
     "name": "Deepnest_East_14[door1]",
